@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-08-01 10:00:00+0800
+date: 2026-07-25 10:00:00+0800
 inline: true
 related_posts: false
 ---
 
-Showcased robotics and embodied AI demonstrations from our ERA Lab to ~900 attendees at the 2026 Community STEM & Drone Discovery Day in Perth.
+Join us at the 2026 Community STEM & Drone Discovery Day in Perth on Saturday, 1 August 2026, where our ERA Lab will showcase hands-on robotics and embodied AI demonstrations!

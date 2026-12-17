@@ -247,6 +247,17 @@
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
+      {% if entry.highlights %}
+        {% assign highlight_items = entry.highlights | split: ';' %}
+        {% for item in highlight_items %}
+          {% assign parts = item | split: '|' %}
+          {% if parts.size == 2 %}
+            {% assign h_label = parts[0] | strip %}
+            {% assign h_url = parts[1] | strip %}
+            <a href="{{ h_url }}" class="btn btn-sm z-depth-0" role="button">{{ h_label }}</a>
+          {% endif %}
+        {% endfor %}
+      {% endif %}
     </div>
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}

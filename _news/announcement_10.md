@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our collaborative paper ["Sashimi-Bot: Autonomous Tri-manual Advanced Manipulation and Cutting of Deformable Objects"](https://www.nature.com/articles/s44182-026-00098-9) was published in *npj Robotics* and featured in a Nature Research Highlight!
+Our collaborative paper ["Sashimi-Bot: Autonomous Tri-manual Advanced Manipulation and Cutting of Deformable Objects"](https://www.nature.com/articles/s44182-026-00098-9) was published in *npj Robotics* and featured in a [Nature Research Highlight](https://www.nature.com/articles/d41586-026-01871-4)!
