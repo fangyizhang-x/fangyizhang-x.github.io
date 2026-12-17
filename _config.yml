@@ -6,13 +6,12 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Fangyi
 middle_name: 
 last_name: Zhang
-email: dr.fangyi.zhang@gmail.com
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Fangyi Zhang's personal website. Based on [*folio](https://github.com/bogoli/-folio) design.
+email: fangyi.zhang@curtin.edu.au
+description: Dr. Fangyi Zhang — Lecturer in the School of EECMS at Curtin University, leading the Embodied Robotics & AI Lab (ERA Lab).
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: robotics, AI # add your own keywords or leave empty
+keywords: robotics, embodied AI, gentle robotic manipulation, tactile sensing, robot learning, sim-to-real transfer, edge AI, Curtin University, ERA Lab
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: robot_x.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -62,9 +61,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://www.fangyizhang.com/assets/img/cv_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -105,13 +104,13 @@ wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.
 whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 wikidata_id: # your wikidata id
 wikipedia_id: # your wikipedia id (Case sensitive)
-work_url: # work page URL
+work_url: https://staffportal.curtin.edu.au/staff/profile/view/fangyi-zhang-a9c650e7/ # work page URL
 x_username: # your X handle
 youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 zotero_username: # your zotero username
 
 contact_note: >
-  Please reach me via email of any interest.
+  Feel free to reach out via email regarding research collaborations, talks, or prospective student opportunities (see Join Us).
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -410,7 +409,6 @@ imagemagick:
     - ".jpeg"
     - ".png"
     - ".tiff"
-    - ".gif"
   output_formats:
     webp: "-quality 85"
 

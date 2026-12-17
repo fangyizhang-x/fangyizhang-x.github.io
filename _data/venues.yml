@@ -1,9 +1,56 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"npj Robotics":
+  color: "#8B1E3F"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"Adv. Mater.":
+  color: "#8B1E3F"
 
-"Vision":
-  color: "#009f36"
+"Light AM":
+  color: "#5B3E6A"
+
+"AMT":
+  color: "#5B3E6A"
+
+"ACS AEM":
+  color: "#5B3E6A"
+
+"IJRR":
+  color: "#1D4E89"
+
+"RA-L":
+  color: "#00629B"
+
+"RAM":
+  color: "#00629B"
+
+"ICRA":
+  color: "#00629B"
+
+"IROS":
+  color: "#00629B"
+
+"CASE":
+  color: "#00629B"
+
+"ACRA":
+  color: "#2C5E8A"
+
+"NeurIPS":
+  color: "#433878"
+
+"ICLR":
+  color: "#433878"
+
+"CVPRW":
+  color: "#1F6F6B"
+
+"ACM MM":
+  color: "#1F6F6B"
+
+"SDM":
+  color: "#1F6F6B"
+
+"ICASSP":
+  color: "#1F6F6B"
+
+"IJCAIW":
+  color: "#1F6F6B"

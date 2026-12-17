@@ -2,7 +2,7 @@
 layout: page
 title: "Sashimi-Bot: Autonomous Tri-manual Manipulation and Cutting of Deformable Objects"
 description: An autonomous three-armed robotic system combining deep reinforcement learning, visual-tactile feedback, and tool manipulation to slice and plate deformable salmon loins (npj Robotics, 2026; Nature Research Highlight).
-img: assets/img/publication_preview/sashimi_bot.png
+img: assets/img/publication_preview/sashimi_bot.gif
 importance: 1
 category: Recent Projects
 related_publications: true
@@ -14,7 +14,7 @@ related_publications: true
 <!-- Project picture -->
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/publication_preview/sashimi_bot.png" title="Sashimi-Bot tri-manual robotic setup" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/publication_preview/sashimi_bot.gif" title="Sashimi-Bot tri-manual robotic setup" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 

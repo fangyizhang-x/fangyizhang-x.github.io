@@ -1,34 +1,27 @@
-"adams":
-  - firstname: ["Edwin", "E.", "E. P.", "Edwin Plimpton"]
-    url: https://en.wikipedia.org/wiki/Edwin_Plimpton_Adams
+"corke":
+  - firstname: ["Peter", "P."]
+    url: https://www.qut.edu.au/about/our-people/academic-profiles/peter.corke
 
-"podolsky":
-  - firstname: ["Boris", "B.", "B. Y.", "Boris Yakovlevich"]
-    url: https://en.wikipedia.org/wiki/Boris_Podolsky
+"leitner":
+  - firstname: ["Jürgen", "Jurgen", "J."]
+    url: https://juxi.net/
 
-"rosen":
-  - firstname: ["Nathan", "N."]
-    url: https://en.wikipedia.org/wiki/Nathan_Rosen
+"milford":
+  - firstname: ["Michael", "M."]
+    url: https://www.qut.edu.au/about/our-people/academic-profiles/michael.milford
 
-"bach":
-  - firstname: ["Johann Sebastian", "J. S."]
-    url: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
+"misimi":
+  - firstname: ["Ekrem", "E."]
+    url: https://www.sintef.no/alle-ansatte/ansatt/ekrem.misimi/
 
-  - firstname: ["Carl Philipp Emanuel", "C. P. E."]
-    url: https://en.wikipedia.org/wiki/Carl_Philipp_Emanuel_Bach
+"lee":
+  - firstname: ["Robert", "R."]
+    url: https://www.linkedin.com/in/robert-lee-a8a98922b/
 
-"przibram":
-  - firstname: ["Karl"]
-    url: https://link.springer.com/article/10.1007/s00016-019-00242-z
+"knopke":
+  - firstname: ["Maceon", "M."]
+    url: https://www.linkedin.com/in/maceonknopke/
 
-"schrodinger":
-  - firstname: ["Erwin"]
-    url: https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger
-
-"lorentz":
-  - firstname: ["Hendrik Antoon"]
-    url: https://en.wikipedia.org/wiki/Hendrik_Lorentz
-
-"planck":
-  - firstname: ["Max"]
-    url: https://en.wikipedia.org/wiki/Max_Planck
+"zhu":
+  - firstname: ["Liguo", "L."]
+    url: https://www.linkedin.com/in/liguo-zhu-2830b2271/

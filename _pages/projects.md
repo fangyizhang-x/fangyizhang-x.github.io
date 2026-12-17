@@ -10,6 +10,12 @@ display_categories: [Active Research Themes, Recent Projects, Earlier Projects]
 horizontal: false
 ---
 
+<div class="mb-3">
+  <span style="background-color: #ffffff; padding: 10px 16px; border-radius: 8px; display: inline-block;">
+    <img src="/assets/img/era_lab_logo.png" alt="ERA Lab — Embodied Robotics & AI Lab Logo" style="max-width: 220px; height: auto;">
+  </span>
+</div>
+
 # ERA Lab – Embodied Robotics & AI Lab
 
 The **Embodied Robotics & AI Lab (ERA Lab)** at [Curtin University](https://www.curtin.edu.au/), led by [Dr. Fangyi Zhang](https://staffportal.curtin.edu.au/staff/profile/view/fangyi-zhang-a9c650e7/), advances research across robotics, embodied/physical AI, machine learning, and autonomous systems to enable robots to interact safely and intelligently with the physical world—with applications spanning industrial automation, agriculture, healthcare, planetary exploration, and other emerging domains.
