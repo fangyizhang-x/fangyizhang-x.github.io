@@ -4,7 +4,7 @@ title: "Join Us"
 permalink: /join-us/
 nav: true
 nav_order: 6
-description: Guidelines for perspective students (HDR, Honours, undergraduates, interns, RAs, and postdocs).
+description: Guidelines for prospective students (HDR, Honours, undergraduates, interns, RAs, and postdocs).
 ---
 
 ***I am seeking highly motivated students with a keen interest in robotics and AI.***
@@ -71,7 +71,11 @@ Generic emails that do not refer to my research will not be answered.
 
 ---
 
-### 1) How to Apply
+### Curtin HDR Application & Reference Guide
+
+<details markdown="1" style="margin: 0.75rem 0; padding: 0.6rem 0.9rem; border: 1px solid var(--global-divider-color); border-radius: 6px;">
+<summary style="cursor: pointer; font-weight: 600;">1) How to Apply</summary>
+
 Follow the guideline at the ["How to apply for a Higher Degree by Research"](https://www.curtin.edu.au/study/applying/research/) page.
 #### Quick overview
 1. **Choose a research degree**: [PhD - Computing](https://www.curtin.edu.au/study/offering/course-research-doctor-of-philosophy---computing--dr-comptg/), [PhD - Electrical and Computer Engineering](https://www.curtin.edu.au/study/offering/course-research-doctor-of-philosophy---electrical-and-computer-engineering--dr-elecen/), [MPhil - Computing](https://www.curtin.edu.au/study/offering/course-rs-master-of-philosophy-computing--mr-comptg/), or [MPhil - Electrical and Computer Engineering](https://www.curtin.edu.au/study/offering/course-research-master-of-philosophy-electrical-and-computer-engineering--mr-elceng/).
@@ -89,15 +93,21 @@ Follow the guideline at the ["How to apply for a Higher Degree by Research"](htt
 *   Visa, CoE, load & work rules are outlined here: [Student visas overview](https://www.curtin.edu.au/study/international-students/living-australia/student-visas/) and [Enrolment & visa info for international students](https://www.curtin.edu.au/students/personal-support/international/enrolment-visas/).
 *   Offer letters and status updates are managed via **Global Curtin**; typical outcomes may take **8–12 weeks**. [HDR application status (FAQ)](https://www.curtin.edu.au/study/help-support/app/answers/detail/a-id/2652/i-am-an-international-student-applying-for-a-higher-degree-by-research-hdr-course-how-will-i-know-the-status-of-my-application/).
 
----
-### 2) Scholarships & Funding
+</details>
+
+<details markdown="1" style="margin: 0.75rem 0; padding: 0.6rem 0.9rem; border: 1px solid var(--global-divider-color); border-radius: 6px;">
+<summary style="cursor: pointer; font-weight: 600;">2) Scholarships &amp; Funding</summary>
+
 > The Curtin HDR Scholarship and RTP are open to both domestic and international students. However, they are significantly more competitive for international students due to the limited number of available scholarships and the large volume of applications. The selection processes for domestic and international students are conducted separately.
 
-<!-- *   **Curtin HDR Scholarship (2026 base)**: **AUD $38,400/yr** stipend (tax‑free) up to **3.5 years** for PhD; domestic packages total ~**AUD $70,000/yr** (stipend + tuition offset). [Scholarship details](https://scholarships.curtin.edu.au/Scholarship/?id=7695). -->
-*   **Research Training Program (RTP)** (Govt): fee offsets + stipend; main round opens **1 July – 18 August** annually. [RTP scholarships](https://www.curtin.edu.au/study/scholarships/research-training-program-rtp-scholarships/) and broader [HDR scholarships & grants](https://www.curtin.edu.au/study/scholarships/applying-for-a-scholarship/hdr-scholarships-awards-and-grants/).
+<!-- *   **Curtin HDR Scholarship (2026 base)**: **AUD $38,400/yr** stipend (tax‑free) up to **3.5 years** for PhD; domestic packages total ~**AUD $70,000/yr** (stipend + tuition offset). [Scholarship details](https://scholarships.curtin.edu.au/Scholarship/?id=7695). -->
+*   **Research Training Program (RTP)** (Govt): fee offsets + stipend; main round opens **1 July – 18 August** annually. [RTP scholarships](https://www.curtin.edu.au/study/scholarships/research-training-program-rtp-scholarships/) and broader [HDR scholarships & grants](https://www.curtin.edu.au/study/scholarships/applying-for-a-scholarship/hdr-scholarships-awards-and-grants/).
 
----
-### 3) After You Enrol: Candidature & Progression
+</details>
+
+<details markdown="1" style="margin: 0.75rem 0; padding: 0.6rem 0.9rem; border: 1px solid var(--global-divider-color); border-radius: 6px;">
+<summary style="cursor: pointer; font-weight: 600;">3) After You Enrol: Candidature &amp; Progression</summary>
+
 #### Duration & load
 *   HDR degrees are **time-based** (not semester-based). Typical windows: **PhD: 2–4 EFTSL**; **MRes/MPhil: 1–2 EFTSL**. [Managing your HDR enrolment](https://www.curtin.edu.au/students/essentials/higher-degree-by-research/managing-your-hdr-enrolment/).
 
@@ -116,17 +126,28 @@ Curtin uses **three** formal milestones; each requires documentation and an **or
 #### Essential facilities & research support funds
 *   Guidelines, reimbursement lists, and forms (including **Essential Facilities**, **Research Support Funds**, **Leave**, etc.) are managed by GRS (Graduate Research School). [HDR forms & guides](https://www.curtin.edu.au/students/essentials/higher-degree-by-research/hdr-forms/).
 
----
-### 4) Thesis, Examination & Viva (Oral Defense)
+</details>
+
+<details markdown="1" style="margin: 0.75rem 0; padding: 0.6rem 0.9rem; border: 1px solid var(--global-divider-color); border-radius: 6px;">
+<summary style="cursor: pointer; font-weight: 600;">4) Thesis, Examination &amp; Viva (Oral Defense)</summary>
+
 *   **Thesis formats**: traditional, **by compilation** (published papers), or creative work + exegesis; prepare per Curtin’s **Thesis Preparation & Submission Guidelines**. [Thesis & examination](https://www.curtin.edu.au/students/essentials/higher-degree-by-research/prepare-thesis/) and [Guidelines for Thesis Preparation and Submission](https://www.curtin.edu.au/wp-content/uploads/sites/8/2022/11/Guidelines-for-Thesis-Preparation-and-Submission.pdf).
-*   **Viva** (oral examination): **compulsory for doctoral students from 1 Jan 2026**; **compulsory for master’s from 1 Jan 2027** (2025 pilot concluded). [Viva Guidelines](https://s30991.pcdn.co/wp-content/uploads/sites/8/2025/11/Viva-guidelines-4.pdf).
+*   **Viva** (oral examination): **compulsory for doctoral students from 1 Jan 2026**; **compulsory for master’s from 1 Jan 2027** (2025 pilot concluded). [Viva Guidelines](https://s30991.pcdn.co/wp-content/uploads/sites/8/2025/11/Viva-guidelines-4.pdf).
 *   Library resources for formatting, publishing strategy, and compilation options: [Theses—Research Toolkit](https://researchtoolkit.library.curtin.edu.au/publishing/strategic-publishing/theses/).
 
----
-### 5) Career & Skills Development (Optional but Recommended)
+</details>
+
+<details markdown="1" style="margin: 0.75rem 0; padding: 0.6rem 0.9rem; border: 1px solid var(--global-divider-color); border-radius: 6px;">
+<summary style="cursor: pointer; font-weight: 600;">5) Career &amp; Skills Development (Optional but Recommended)</summary>
+
 *   Curtin runs **GRASP** training, library workshops and AI‑focused sessions to accelerate research (e.g., **AI in research: practical examples** from the Curtin AI Forum 2025). [AI practical examples](https://staffportal.curtin.edu.au/research/training/ai-in-research-practical-examples/) and [Library research support](https://www.curtin.edu.au/library/research/).
 
----
-### Attribution & Acknowledgements
+</details>
+
+<details markdown="1" style="margin: 0.75rem 0; padding: 0.6rem 0.9rem; border: 1px solid var(--global-divider-color); border-radius: 6px;">
+<summary style="cursor: pointer; font-weight: 600;">Attribution &amp; Acknowledgements</summary>
+
 *   University HDR policies, forms, milestones, ethics and thesis resources. [HDR portal](https://www.curtin.edu.au/students/essentials/higher-degree-by-research/), [Forms & guides](https://www.curtin.edu.au/students/essentials/higher-degree-by-research/hdr-forms/), [Milestones](https://www.curtin.edu.au/students/essentials/higher-degree-by-research/milestones/), [Thesis & Viva](https://www.curtin.edu.au/students/essentials/higher-degree-by-research/prepare-thesis/), [Ethics & safety](https://www.curtin.edu.au/students/essentials/higher-degree-by-research/ethics-safety/).
 *   Scholarships (RTP). [RTP page](https://www.curtin.edu.au/study/higher-degree-by-research/rtp-scholarship/), [Scholarships & grants](https://www.curtin.edu.au/study/scholarships/applying-for-a-scholarship/hdr-scholarships-awards-and-grants/).
+
+</details>
