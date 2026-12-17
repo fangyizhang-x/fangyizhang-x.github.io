@@ -34,13 +34,20 @@ nav_order: 4
 ### Current Students
 ---
 #### HDR Students
+- Aaron de Vos - PhD student (commenced 2026), co-supervised with [Dr. Hui Xie](https://staffportal.curtin.edu.au/staff/profile/view/hui-xie-2a396275/), Thesis: Learning Gentle Robotic Manipulation with Tactile Sensing
+- [Thomas Soto-Kitcher](https://www.linkedin.com/in/tom-soto-kitcher-a011902bb) - PhD student (commenced 2026), co-supervised with [Dr. Senjian An](https://staffportal.curtin.edu.au/staff/profile/view/senjian-an-433dd22d/) and [Dr. Hui Xie](https://staffportal.curtin.edu.au/staff/profile/view/hui-xie-2a396275/), Thesis: Deep Reinforcement Learning Framework for Manipulating 3D Deformable Objects: A Case Study in Fruit Tree Pruning Robotics
 - Lucas Hoefs - PhD student (commenced 2025), co-supervised with [Dr. Hui Xie](https://staffportal.curtin.edu.au/staff/profile/view/hui-xie-2a396275/) and [Dr. Senjian An](https://staffportal.curtin.edu.au/staff/profile/view/senjian-an-433dd22d/), Thesis: Robust and Efficient Robotic Navigation in Complex, Dynamic Environments
 
 #### Honours/Final-Year Project Students
-- [Lachlan Raffan](https://www.linkedin.com/in/lachie-raffan2026/) - Honours student (commenced Semester 2, 2025), Project: Design of a Modular Robotic Hand with Integrated Tactile Sensing
-- [Austin Suwandi](https://www.linkedin.com/in/austinsuwandi/) - Honours student (commenced Semester 2, 2025), Project: Duplication and Application of Hugging Face LeRobot SO-101 Arm with SmolVLA for Robotic Grasping and Manipulation
-- Campbell Lamont - Honours student (commenced Semester 2, 2025), Project: Development and Application of eFlesh for Robotic Grasping and Manipulation of Delicate Objects
-- [Md Sihab Uddin](https://www.linkedin.com/in/sihab-mte16ruet/) - Master's final-year project student (commenced Semester 2, 2025), Project: Edge AI for Real-time Hazard Prediction in Underground Mines
+- Brady McMaster - Honours student (commencing Semester 1, 2027), Project: Building a Bionic Hand with Tactile/Force Sensing for OpenArm 2.0 and its Use Case Study on Gentle Robotic Manipulation
+- Ethan Yi De Tan - Honours student (commencing Semester 1, 2027), co-supervised with Dr. Dominic Teichmann (Fiona Stanley Hospital), Project: Tactile/Force Feedback for Surgical-Style Manipulation on OpenArm 2.0 and its Use Case Study on Gentle Knot Tightening
+- Kyle Hameister - Honours student (commencing Semester 1, 2027), co-supervised with Amandeep Tanday, Project: Gripper Design for Gentle Robotic Manipulation of Geological Materials for Space Exploration
+- Bailey Haffner - Honours student (commenced Semester 2, 2026), Project: Design of a Reconfigurable Tactile Robotic Gripper with Closed-Loop Force Control for the Non-Destructive Collection of Hot-Spring Silica Sinters in Martian Environments
+- Baylan Hirjee - Honours student (commenced Semester 2, 2026), Project: Investigating Low-Cost Upper-Limb Myoelectric Prosthetic Arms with Multi-Gesture Functionality
+- Blair Reeves - Honours student (commenced Semester 2, 2026), co-supervised with Amandeep Tanday, Project: Building of an Open-Source Haptic Force Feedback Glove for Dexterous Manipulation
+- Sean Ferris - Honours student (commenced Semester 2, 2026), Project: Machine Learning for Slip Detection Using a Lab-Collected Tactile Dataset
+- Zhiqing Yang - Master's final-year project student (commenced Semester 2, 2026), Project: Development and Evaluation of an Open-Source Haptic Glove for Dexterous Teleoperation and Demonstration Data Collection
+- Jacob Brancato - Honours student (commenced Semester 1, 2026), Project: Learning Tactile-Based Robotic Manipulation
 
 ### Alumni
 ---
@@ -48,6 +55,18 @@ nav_order: 4
 - [Robert Lee](https://www.linkedin.com/in/robert-lee-a8a98922b/) - QUT PhD graduate (2023), co-supervised with [Prof. Peter Corke](https://www.qut.edu.au/about/our-people/academic-profiles/peter.corke), Thesis: [Learning Robotic Manipulation of Deformable Objects in the Real World](https://eprints.qut.edu.au/242729/1/Robert+Lee+Thesis(3).pdf), now a Research Engineer at [Woven by Toyota](https://woven.toyota/en/)
 
 #### Honours/Final-Year Project Students
+- Alfred McClelland - Curtin Honours graduate (2026), Thesis: Geometric Shape Classification Using the Low-Cost eFlesh Tactile Sensor
+- [Austin Suwandi](https://www.linkedin.com/in/austinsuwandi/) - Curtin Honours graduate (2026), Thesis: Development and Evaluation of a Low-Cost Hugging Face LeRobot SO-101 Robotic Arm Using Vision-Language-Action and Imitation Learning Policies for Grasping and Manipulation
+- Bruce Davidson - Curtin Honours graduate (2026), Thesis: eFlesh Tactile Sensor Hardware and Data Acquisition
+- Campbell Lamont - Curtin Honours graduate (2026), Thesis: Development and Application of eFlesh for Robotic Grasping and Manipulation of Delicate Objects
+- Christopher Cakir - Curtin Honours graduate (2026), Thesis: Design, Integration and Evaluation of an Open-Source Mobile Robotic Manipulator (LeKiwi) for Autonomous Household Assistance
+- Danny Cao - Curtin Honours graduate (2026), Thesis: Active Perception for Cluttered-Scene Manipulation with the Open-Source SO-101 Arm
+- [Lachlan Raffan](https://www.linkedin.com/in/lachie-raffan2026/) - Curtin Honours graduate (2026), Thesis: Design of an Anthropomorphic Robotic Hand with Integrated Tactile Sensors
+- Marius Rodari - Curtin Honours graduate (2026), Thesis: Designing a Structure that is Multi-Material Capable and Customisable for 3D Printing Touch Sensors, Expanding upon eFlesh
+- [Md Sihab Uddin](https://www.linkedin.com/in/sihab-mte16ruet/) - Curtin Master’s graduate (2026), Thesis: Edge AI for Real-time Hazard Prediction in Underground Mines
+- Nicholas Gaman - Curtin Honours graduate (2026), Thesis: Development and Evaluation of a Low-Cost Anthropomorphic Robotic Hand for Vision-Based Teleoperation and Tactile Grasp Control
+- Shea Retallack - Curtin Honours graduate (2026), Thesis: Development of Distributed Magnetic Tactile Sensing System for Robotic Collision Detection and Localisation
+- Thomas Sounness - Curtin Honours graduate (2026), Thesis: Building of an Open-Sourced Mobile Robotic Manipulator
 - [George Calvert](https://www.linkedin.com/in/george-calvert-41ba91203/) - Curtin Honours graduate (2025), co-supervised with [Prof. Cesar Ortega-Sanchez](https://staffportal.curtin.edu.au/staff/profile/view/cesar-ortega-sanchez-8b14351c/), Thesis: Implementation of a Neural Network on a FPGA Borad
 - [Kristopher Toombs](https://www.linkedin.com/in/kristopher-toombs-22374b21b/) - QUT Honours graduate (2024), Thesis: Humanoid Robotic Hand Dexterity - V1 DexHand Replication, now a Graduate Project Engineer at [Golden Cockerel](https://www.goldencockerel.com.au/)
 - [Joseph Turner](https://www.linkedin.com/in/josephturner2/) - QUT Honours graduate (2024), Thesis: Assessing First Person Perspective Robotic Grasping via Wireless Instrumented Objects, now a Control System Engineer at [Witthoft Engineering](https://www.witthoft.com.au/)
