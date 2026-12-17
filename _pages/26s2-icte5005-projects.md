@@ -10,7 +10,7 @@ nav: false
 
 This page presents selected final projects from the **2026 Semester 2** delivery of [ICTE5005: Industrial Automation and Robotics](https://handbook.curtin.edu.au/units/unit-pg-industrial-automation-and-robotics--icte5005v1), showcasing projects whose team members agreed to share their work publicly (not all projects from the cohort are listed).
 
-These Industrial Automation and Robotics projects demonstrate the translation of distributed sensing, control, and automation concepts into working multi-node hardware prototypes. Throughout the unit, students designed modular industrial automation systems addressing real-world application scenarios, analyzed key engineering challenges and trade-offs, and validated core sensing, inter-controller communication, actuation, and fault-handling behaviors on physical microcontroller hardware.
+These Industrial Automation and Robotics projects demonstrate the translation of core concepts from lectures and hands-on laboratories into working mock automation systems. Working in teams, students selected a real-world industrial automation scenario, analysed the problem and engineering trade-offs using knowledge from within and beyond the unit, designed a scientifically justified automation solution, and demonstrated a working prototype—applying key topics including sensing, actuation, data transmission, state estimation, feedback control, human-machine interaction, safety, and emerging Industry 4.0 and AI techniques.
 
 *We acknowledge the dedication, technical innovation, and professional engagement demonstrated by the entire cohort.*
 
@@ -35,8 +35,6 @@ These Industrial Automation and Robotics projects demonstrate the translation of
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe src="https://www.youtube.com/embed/ty39LiTae5I" title="Project 2 Demo" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-
-- **Code:** Not publicly available.
 
 <br>
 

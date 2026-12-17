@@ -11,14 +11,66 @@ description: Guidelines for perspective students (HDR, Honours, undergraduates, 
 
 ## For prospective visiting researchers/students:
 ---
-Please send your **CV** and **research proposal** to [fangyi.zhang@curtin.edu.au](mailto:fangyi.zhang@curtin.edu.au). We welcome Chinese Government Scholarships (CSC) supported researchers and students.
+Please send your **CV**, a **research proposal** (1–2 pages: topic, objectives, how it connects to my group's work, and intended visit dates), and details of your **funding** to [fangyi.zhang@curtin.edu.au](mailto:fangyi.zhang@curtin.edu.au). We welcome researchers and students supported by Chinese Government Scholarships (CSC).
 
 ## For prospective honours/final-year project students:
 ---
-If you are passionate about Robotics and/or AI and have a relevant background, feel free to drop me an [email](mailto:fangyi.zhang@curtin.edu.au) to discuss potential opportunities for honours or final-year projects.
+If you are passionate about robotics and/or AI and have a relevant background, [email me](mailto:fangyi.zhang@curtin.edu.au) with a short CV, your academic record, and a few sentences on which of my research themes interests you and why.
 
 ## For prospective HDR (PhD/MPhil/MRes) students:
 ---
+I receive many enquiries and can take on only a small number of HDR students each year. To give every serious application proper attention, please read this section before contacting me. **Enquiries that do not follow these steps will not receive a reply.**
+
+### Before You Contact Me
+
+#### Is this a good fit?
+
+My group works on robots that interact physically and gently with the world, including:
+
+- tactile and force sensing for manipulation
+- gentle grasping and handling of soft, fragile or deformable objects
+- learning-based and model-based control for contact-rich tasks
+- applications in industrial automation and medical robotics
+
+Successful applicants usually have:
+
+- a research thesis (Honours or Masters) or equivalent research experience in engineering, computer science, physics or mathematics
+- solid foundations in linear algebra, 3D rotations and coordinate frames, and probability
+- confident Python (NumPy) programming; C++ and ROS are a plus
+- some background in robot kinematics, control or perception
+- hands-on experience building or debugging a real system
+- evidence of driving a project forward independently
+
+#### What to send
+
+Email [fangyi.zhang@curtin.edu.au](mailto:fangyi.zhang@curtin.edu.au) with the subject line **"HDR application: [your name] – [proposed topic]"**, including in one message:
+
+1. **CV**: degrees, research projects, publications and technical skills.
+2. **Academic transcripts** for all degrees.
+3. **Critical review (1–2 pages, referenced)** of one or two papers from the last three years related to the themes above: what they contribute, their main weakness, and one research question you would pursue next. Please write this yourself; we will discuss it in detail at interview.
+4. **Code sample**: a link to a repository you wrote, noting which parts are yours.
+5. **Thesis or best piece of research writing** (PDF).
+6. **Two referees**, at least one a former research supervisor.
+7. **Funding plans**: the scholarship(s) you intend to apply for, your intended start date, and whether you are a domestic or international applicant.
+
+Generic emails that do not refer to my research will not be answered.
+
+#### Selection process
+
+1. I review complete applications and shortlist candidates.
+2. Shortlisted candidates receive a short paper to read before an online interview (about 60 minutes) with me and a co-supervisor.
+3. The interview covers your research experience, the paper and your critical review, technical questions in mathematics, programming and robotics, a short design problem, and your goals.
+4. I contact your referees before confirming support.
+5. If I support your application, you then submit the EOI naming me as your preferred supervisor (see How to Apply below).
+
+#### What to expect
+
+**From me:** regular one-to-one meetings, timely feedback on your writing, access to robot hardware in the [ERA Lab](https://fangyizhang.com/era_lab/), and support with publications and career development.
+
+**From you:** ownership of your project, steady progress between meetings, honest reporting of results (including failures), and acting on feedback.
+
+---
+
 ### 1) How to Apply
 Follow the guideline at the ["How to apply for a Higher Degree by Research"](https://www.curtin.edu.au/study/applying/research/) page.
 #### Quick overview
