@@ -3,8 +3,8 @@ layout: page
 title: Deep Learning and Its Utility for Data Mining and Computer Vision 
 description: This is the research I did at the Alibaba DAMO Academy.
 img: assets/img/project_6.png
-importance: 3
-category: Robotics and AI
+importance: 2
+category: Earlier Projects
 # category: AI
 related_publications: true
 ---
@@ -24,7 +24,7 @@ related_publications: true
 
 <p class="mt-3"> Research Highlights</p>
 <ul>
-  <li> Aiming to learn better visual representations/embeddings for diverse downstream tasks, we introduced a new attention mechanism (B-Attention) for more robust grasph structure learning via multiple statistical tests {% cite wang2022robust %}. The effectiveness of multiple tests for graph structure learning is verified both theoretically and empirically on multiple clustering and ReID benchmark datasets.</li>
+  <li> Aiming to learn better visual representations/embeddings for diverse downstream tasks, we introduced a new attention mechanism (B-Attention) for more robust graph structure learning via multiple statistical tests {% cite wang2022robust %}. The effectiveness of multiple tests for graph structure learning is verified both theoretically and empirically on multiple clustering and ReID benchmark datasets.</li>
   <li> Aiming for learning better visual representations/embeddings with less noisy graphs using Graph Convolutional Neural Networks (GCNs), we proposed a method (Ada-NETS) to adaptively remove noisy nodes in graphs {% cite wang2022adanets %}. Experiments on multiple public clustering datasets show that Ada-NETS significantly outperforms current state-of-the-art methods, proving its superiority and generalization.</li>
   <li> To better understand the data imbalance problem in training GCNs, we conducted an empirical study on GCN-based clustering with imbalanced datasets, yielding valuable insights into the issue {% cite yang2021gcn %}.</li>
   <li> To tackle the problems of tail shadow and background distortion in learning-based video compression, we introduced a new method for more accurate motion prediction, which surpassed the state-of-the-art rate-distortion performance in most video compression datasets {% cite z9746149 %}.</li>

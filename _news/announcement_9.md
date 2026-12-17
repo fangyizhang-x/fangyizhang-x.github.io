@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I will be delivering an invited talk, *"Toward Gentle Robotic Manipulation of Geological Materials in Planetary Exploration"*, at the India Mars Science Workshop hosted by the [Centre for Earth Sciences, IISc Bangalore](https://ceas.iisc.ac.in/) on 24 April 2026.
+I will be delivering an invited talk, *"Toward Gentle Robotic Manipulation of Geological Materials in Planetary Exploration"*, at the [India Mars Science Workshop](https://ceas.iisc.ac.in/uploads/india-mars-science-workshop.pdf) hosted by the [Centre for Earth Sciences, IISc Bangalore](https://ceas.iisc.ac.in/) on 24 April 2026.

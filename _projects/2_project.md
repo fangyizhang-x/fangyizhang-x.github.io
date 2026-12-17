@@ -3,8 +3,8 @@ layout: page
 title: Robotic Manipulation for Warehouse and Household Applications
 description: Amazon Picking Challenge (2016) As part of the Team ACRV for the Amazon Picking Challenge 2016, I worked on hand-eye calibration with Dr. Leo Wu. Household Applications This is a project I worked on during my visit to the Perception and Robotics Group at the University of Maryland, College Park, Sep-Dec 2016.
 img: assets/img/project_2.png
-importance: 11
-category: Robotics and AI
+importance: 4
+category: Earlier Projects
 related_publications: false
 ---
 <!-- Project title and date -->
@@ -47,9 +47,9 @@ related_publications: false
 </div>
 
 <div class="mt-3">
-  <a class="badge badge-light" href="/tag/robotic-manipulation/">robotic manipulation</a>
-  <a class="badge badge-light" href="/tag/robotic-picking-and-placing/">robotic picking and placing</a>
-  <a class="badge badge-light" href="/tag/robotic-vision/">robotic vision</a>
-  <a class="badge badge-light" href="/tag/deep-learning/">deep learning</a>
-  <a class="badge badge-light" href="/tag/motion-planning/">motion planning</a>
+  <span class="badge badge-light">robotic manipulation</span>
+  <span class="badge badge-light">robotic picking and placing</span>
+  <span class="badge badge-light">robotic vision</span>
+  <span class="badge badge-light">deep learning</span>
+  <span class="badge badge-light">motion planning</span>
 </div>

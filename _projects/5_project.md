@@ -1,35 +1,34 @@
 ---
 layout: page
 title: Assessing Compliant Robotic Manipulation with Instrumented Objects
-description: A project investigating using instrumented objects to assess compliant robotic manipulation performance.
+description: Assessing compliant robotic grasping from a first-object perspective using embedded 3D Hall sensors and neural networks (IEEE RA-L 2024; QUT News highlight).
 img: assets/img/project_5.png
-importance: 2
-category: Robotics and AI
+importance: 3
+category: Recent Research
 related_publications: true
 ---
 <!-- Project title and date -->
 <h3><strong>Assessing Compliant Robotic Manipulation with Instrumented Objects</strong></h3>
-<p>June 6, 2022</p>
+<p>2024</p>
 
 <!-- Project picture -->
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/project_5.png" title="instrumented objects" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/project_5.png" title="Instrumented objects for grasping assessment" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
 <!-- Content -->
 <div class="mt-3">
-      <p>Please refer to <a href="https://github.com/fangyizhang-x/inst-obj" target="_blank" rel="noopener">the external project page for more details {% cite z10538419 %}.</a></p>
+  <p>Published in <em>IEEE Robotics and Automation Letters (RA-L)</em> and presented at ICRA@40 {% cite z10538419 %}, this project introduces instrumented compliant objects to directly measure contact locations and applied grasping forces from a first-object perspective. Using embedded 3D Hall-effect sensors, magnets, and neural network force/contact estimators, the design evaluates parallel-jaw grasping on compliant objects to help prevent slip and object damage.</p>
 
-  <!-- <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-    <iframe src="https://www.youtube.com/embed/FGUM7P4xpGg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
-  </div> -->
+  <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+    <iframe src="https://www.youtube.com/embed/kQSZlNxYRrs" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Instrumented Objects Demo Video"></iframe>
+  </div>
 
-  <!-- <p class="mt-3">Contributions:</p>
+  <p class="mt-3">Links:</p>
   <ul>
-    <li>Developed a beacon code selection algorithm and a decomposition algorithm for blindly mixed beacon signals, based on CDMA code selection principles and Gold-sequence correlation properties.</li>
-    <li>Participated in the development of a light intensity distribution map generation algorithm using Gaussian Process Regression.</li>
-    <li>Participated in the development of localization and path planning algorithms using Kalman Filter (KF) and A star.</li>
-  </ul> -->
+    <li><a href="https://github.com/fangyizhang-x/inst-obj" target="_blank" rel="noopener">Project Page &amp; Code (GitHub)</a></li>
+    <li><a href="https://www.qut.edu.au/news?id=196009" target="_blank" rel="noopener">QUT News Feature: "A little help for robots that don't know their own strength"</a></li>
+  </ul>
 </div>
