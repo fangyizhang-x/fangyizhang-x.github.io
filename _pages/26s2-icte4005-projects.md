@@ -8,7 +8,7 @@ nav: false
 
 ## ICTE4005 - Industrial Automation and Robotics
 
-This page presents final case study projects from the **2026 Semester 2** delivery of [ICTE4005: Industrial Automation and Robotics](https://handbook.curtin.edu.au/units/unit-ug-industrial-automation-and-robotics--icte4005v1).
+This page presents selected final case study projects from the **2026 Semester 2** delivery of [ICTE4005: Industrial Automation and Robotics](https://handbook.curtin.edu.au/units/unit-ug-industrial-automation-and-robotics--icte4005v1), showcasing projects whose team members agreed to share their work publicly (not all projects from the cohort are listed).
 
 These Industrial Automation and Robotics projects demonstrate the translation of distributed sensing, control, and automation concepts into working multi-node hardware prototypes. Throughout the unit, students designed modular industrial automation systems addressing real-world application scenarios, analyzed key engineering challenges and trade-offs, and validated core sensing, inter-controller communication, actuation, and fault-handling behaviors on physical microcontroller hardware.
 

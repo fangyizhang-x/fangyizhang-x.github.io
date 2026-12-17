@@ -8,7 +8,7 @@ nav: false
 
 ## CMPE6012 - Artificial Intelligence and Machine Learning in Embedded Systems
 
-This page presents final projects from the **2025 Semester 2** delivery of [CMPE6012: Artificial Intelligence and Machine Learning in Embedded Systems](https://handbook.curtin.edu.au/units/unit-pg-artificial-intelligence-and-machine-learning-in-embedded-systems--cmpe6012v1).
+This page presents selected final projects from the **2025 Semester 2** delivery of [CMPE6012: Artificial Intelligence and Machine Learning in Embedded Systems](https://handbook.curtin.edu.au/units/unit-pg-artificial-intelligence-and-machine-learning-in-embedded-systems--cmpe6012v1), showcasing projects whose team members agreed to share their work publicly (not all projects from the cohort are listed).
 
 These Embedded AI/ML projects demonstrate the successful translation of fundamental Machine Learning concepts into practical, real-time solutions. Throughout the unit, students were guided to leverage state-of-the-art pre-trained models to address real-world challenges on resource-constrained embedded platforms. By optimizing and deploying these models on NVIDIA Jetson hardware, students have provided tangible evidence of their proficiency in Edge AI, inference acceleration using TensorRT, and hardware-software co-design (skills highly valued in modern intelligent systems engineering).
 

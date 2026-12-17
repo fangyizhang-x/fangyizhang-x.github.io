@@ -45,7 +45,10 @@ nav_order: 4
 - Bailey Haffner - Honours student (commenced Semester 2, 2026), Project: Design of a Reconfigurable Tactile Robotic Gripper with Closed-Loop Force Control for the Non-Destructive Collection of Hot-Spring Silica Sinters in Martian Environments
 - Baylan Hirjee - Honours student (commenced Semester 2, 2026), Project: Investigating Low-Cost Upper-Limb Myoelectric Prosthetic Arms with Multi-Gesture Functionality
 - Blair Reeves - Honours student (commenced Semester 2, 2026), co-supervised with Amandeep Tanday, Project: Building of an Open-Source Haptic Force Feedback Glove for Dexterous Manipulation
+- Eunbee Lee - Master's final-year project student (commenced Semester 2, 2026), Project: Agentic AI Tutor (group project)
+- Heyjin Song - Master's final-year project student (commenced Semester 2, 2026), Project: Agentic AI Tutor (group project)
 - Sean Ferris - Honours student (commenced Semester 2, 2026), Project: Machine Learning for Slip Detection Using a Lab-Collected Tactile Dataset
+- Siyuan Xing - Master's final-year project student (commenced Semester 2, 2026), Project: Agentic AI Tutor (group project)
 - Zhiqing Yang - Master's final-year project student (commenced Semester 2, 2026), Project: Development and Evaluation of an Open-Source Haptic Glove for Dexterous Teleoperation and Demonstration Data Collection
 - Jacob Brancato - Honours student (commenced Semester 1, 2026), Project: Learning Tactile-Based Robotic Manipulation
 
@@ -61,10 +64,13 @@ nav_order: 4
 - Campbell Lamont - Curtin Honours graduate (2026), Thesis: Development and Application of eFlesh for Robotic Grasping and Manipulation of Delicate Objects
 - [Christopher Cakir](https://github.com/christopher-cakir) - Curtin Honours graduate (2026), Thesis: Design, Integration and Evaluation of an Open-Source Mobile Robotic Manipulator (LeKiwi) for Autonomous Household Assistance ([GitHub](https://github.com/christopher-cakir/lekiwi_household_platform))
 - [Danny Cao](https://github.com/dannyc-hub) - Curtin Honours graduate (2026), Thesis: Active Perception for Cluttered-Scene Manipulation with the Open-Source SO-101 Arm ([GitHub](https://github.com/dannyc-hub/SO101-Arm_AP))
+- [Giorgio Olivero](https://github.com/OliveroRNDev) - Curtin Master’s graduate (2026), Project: Agentic Multimodal Tutor for Embodied AI and Edge Computing (group project, [GitHub](https://github.com/PrasannaTandukar/bitcraft))
 - [Lachlan Raffan](https://www.linkedin.com/in/lachie-raffan2026/) - Curtin Honours graduate (2026), Thesis: Design of an Anthropomorphic Robotic Hand with Integrated Tactile Sensors
 - [Marius Rodari](https://orcid.org/0009-0001-6618-0847) - Curtin Honours graduate (2026), Thesis: Designing a Structure that is Multi-Material Capable and Customisable for 3D Printing Touch Sensors, Expanding upon eFlesh
+- Marko Koiduste - Curtin Master’s graduate (2026), Project: Agentic Multimodal Tutor for Embodied AI and Edge Computing (group project, [GitHub](https://github.com/PrasannaTandukar/bitcraft))
 - [Md Sihab Uddin](https://www.linkedin.com/in/sihab-mte16ruet/) - Curtin Master’s graduate (2026), Thesis: Edge AI for Real-time Hazard Prediction in Underground Mines ([GitHub](https://github.com/thisissihab/final_year_project_submission))
 - Nicholas Gaman - Curtin Honours graduate (2026), Thesis: Development and Evaluation of a Low-Cost Anthropomorphic Robotic Hand for Vision-Based Teleoperation and Tactile Grasp Control
+- [Prasanna Tandukar](https://github.com/PrasannaTandukar) - Curtin Master’s graduate (2026), Project: Agentic Multimodal Tutor for Embodied AI and Edge Computing (group project, [GitHub](https://github.com/PrasannaTandukar/bitcraft))
 - Shea Retallack - Curtin Honours graduate (2026), Thesis: Development of Distributed Magnetic Tactile Sensing System for Robotic Collision Detection and Localisation
 - Thomas Sounness - Curtin Honours graduate (2026), Thesis: Building of an Open-Sourced Mobile Robotic Manipulator
 - [George Calvert](https://www.linkedin.com/in/george-calvert-41ba91203/) - Curtin Honours graduate (2025), co-supervised with [Prof. Cesar Ortega-Sanchez](https://staffportal.curtin.edu.au/staff/profile/view/cesar-ortega-sanchez-8b14351c/), Thesis: Implementation of a Neural Network on a FPGA Borad

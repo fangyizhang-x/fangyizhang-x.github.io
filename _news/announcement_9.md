@@ -1,0 +1,8 @@
+---
+layout: post
+date: 2026-04-24 10:00:00+0800
+inline: true
+related_posts: false
+---
+
+Delivered an invited talk, *"Toward Gentle Robotic Manipulation of Geological Materials in Planetary Exploration"*, at the India Mars Science Workshop hosted by the [Centre for Earth Sciences, IISc Bangalore](https://ceas.iisc.ac.in/).
