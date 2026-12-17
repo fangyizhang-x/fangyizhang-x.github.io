@@ -36,7 +36,7 @@ nav_order: 4
 #### HDR Students
 - Aaron de Vos - PhD student (commenced 2026), co-supervised with [Dr. Hui Xie](https://staffportal.curtin.edu.au/staff/profile/view/hui-xie-2a396275/), Thesis: Learning Gentle Robotic Manipulation with Tactile Sensing
 - [Thomas Soto-Kitcher](https://www.linkedin.com/in/tom-soto-kitcher-a011902bb) - PhD student (commenced 2026), co-supervised with [Dr. Senjian An](https://staffportal.curtin.edu.au/staff/profile/view/senjian-an-433dd22d/) and [Dr. Hui Xie](https://staffportal.curtin.edu.au/staff/profile/view/hui-xie-2a396275/), Thesis: Deep Reinforcement Learning Framework for Manipulating 3D Deformable Objects: A Case Study in Fruit Tree Pruning Robotics
-- Lucas Hoefs - PhD student (commenced 2025), co-supervised with [Dr. Hui Xie](https://staffportal.curtin.edu.au/staff/profile/view/hui-xie-2a396275/) and [Dr. Senjian An](https://staffportal.curtin.edu.au/staff/profile/view/senjian-an-433dd22d/), Thesis: Robust and Efficient Robotic Navigation in Complex, Dynamic Environments
+- [Lucas Hoefs](https://orcid.org/0009-0002-4254-7111) - PhD student (commenced 2025), co-supervised with [Dr. Hui Xie](https://staffportal.curtin.edu.au/staff/profile/view/hui-xie-2a396275/) and [Dr. Senjian An](https://staffportal.curtin.edu.au/staff/profile/view/senjian-an-433dd22d/), Thesis: Robust and Efficient Robotic Navigation in Complex, Dynamic Environments
 
 #### Honours/Final-Year Project Students
 - Brady McMaster - Honours student (commencing Semester 1, 2027), Project: Building a Bionic Hand with Tactile/Force Sensing for OpenArm 2.0 and its Use Case Study on Gentle Robotic Manipulation
@@ -59,11 +59,11 @@ nav_order: 4
 - [Austin Suwandi](https://www.linkedin.com/in/austinsuwandi/) - Curtin Honours graduate (2026), Thesis: Development and Evaluation of a Low-Cost Hugging Face LeRobot SO-101 Robotic Arm Using Vision-Language-Action and Imitation Learning Policies for Grasping and Manipulation
 - Bruce Davidson - Curtin Honours graduate (2026), Thesis: eFlesh Tactile Sensor Hardware and Data Acquisition
 - Campbell Lamont - Curtin Honours graduate (2026), Thesis: Development and Application of eFlesh for Robotic Grasping and Manipulation of Delicate Objects
-- Christopher Cakir - Curtin Honours graduate (2026), Thesis: Design, Integration and Evaluation of an Open-Source Mobile Robotic Manipulator (LeKiwi) for Autonomous Household Assistance
-- Danny Cao - Curtin Honours graduate (2026), Thesis: Active Perception for Cluttered-Scene Manipulation with the Open-Source SO-101 Arm
+- [Christopher Cakir](https://github.com/christopher-cakir) - Curtin Honours graduate (2026), Thesis: Design, Integration and Evaluation of an Open-Source Mobile Robotic Manipulator (LeKiwi) for Autonomous Household Assistance ([GitHub](https://github.com/christopher-cakir/lekiwi_household_platform))
+- [Danny Cao](https://github.com/dannyc-hub) - Curtin Honours graduate (2026), Thesis: Active Perception for Cluttered-Scene Manipulation with the Open-Source SO-101 Arm ([GitHub](https://github.com/dannyc-hub/SO101-Arm_AP))
 - [Lachlan Raffan](https://www.linkedin.com/in/lachie-raffan2026/) - Curtin Honours graduate (2026), Thesis: Design of an Anthropomorphic Robotic Hand with Integrated Tactile Sensors
-- Marius Rodari - Curtin Honours graduate (2026), Thesis: Designing a Structure that is Multi-Material Capable and Customisable for 3D Printing Touch Sensors, Expanding upon eFlesh
-- [Md Sihab Uddin](https://www.linkedin.com/in/sihab-mte16ruet/) - Curtin Master’s graduate (2026), Thesis: Edge AI for Real-time Hazard Prediction in Underground Mines
+- [Marius Rodari](https://orcid.org/0009-0001-6618-0847) - Curtin Honours graduate (2026), Thesis: Designing a Structure that is Multi-Material Capable and Customisable for 3D Printing Touch Sensors, Expanding upon eFlesh
+- [Md Sihab Uddin](https://www.linkedin.com/in/sihab-mte16ruet/) - Curtin Master’s graduate (2026), Thesis: Edge AI for Real-time Hazard Prediction in Underground Mines ([GitHub](https://github.com/thisissihab/final_year_project_submission))
 - Nicholas Gaman - Curtin Honours graduate (2026), Thesis: Development and Evaluation of a Low-Cost Anthropomorphic Robotic Hand for Vision-Based Teleoperation and Tactile Grasp Control
 - Shea Retallack - Curtin Honours graduate (2026), Thesis: Development of Distributed Magnetic Tactile Sensing System for Robotic Collision Detection and Localisation
 - Thomas Sounness - Curtin Honours graduate (2026), Thesis: Building of an Open-Sourced Mobile Robotic Manipulator
