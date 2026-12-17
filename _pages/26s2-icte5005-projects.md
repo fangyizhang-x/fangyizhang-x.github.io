@@ -36,7 +36,7 @@ These Industrial Automation and Robotics projects demonstrate the translation of
   <iframe src="https://www.youtube.com/embed/ty39LiTae5I" title="Project 2 Demo" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-- **Code:** [GitHub Repository](https://github.com/WanJingLau/smart-classroom-energy-control)
+- **Code:** Not publicly available.
 
 <br>
 

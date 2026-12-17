@@ -49,6 +49,7 @@ jobs:
         with:
           fail: true
           # removed md files that include liquid tags
+          # The Curtin EOI form redirects repeatedly for the automated checker.
           args: >
             --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
             --exclude-path README.md
@@ -56,6 +57,7 @@ jobs:
             --exclude-path _pages/blog.md
             --exclude-path _posts/2018-12-22-distill.md
             --exclude-path _posts/2023-04-24-videos.md
+            --exclude '^https://forms\.curtin\.edu\.au/Produce/wizard/791e8f99-aacb-41ad-9f83-b2cceebab565/?$'
             --verbose
             --no-progress
             --max-retries 3
