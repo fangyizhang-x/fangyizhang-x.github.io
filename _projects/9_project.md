@@ -21,7 +21,7 @@ related_publications: false
 
   <p class="mt-3">Current PhD Projects:</p>
   <ul>
-    <li><strong>Learning Gentle Robotic Manipulation with Tactile Sensing</strong> &mdash; Aaron de Vos</li>
+    <li><strong>Learning Gentle Robotic Manipulation with Tactile Sensing</strong> &mdash; <a href="https://www.linkedin.com/in/aaron-devos/" target="_blank" rel="noopener">Aaron de Vos</a></li>
     <li><strong>Deep Reinforcement Learning Framework for Manipulating 3D Deformable Objects: A Case Study in Fruit Tree Pruning Robotics</strong> &mdash; <a href="https://www.linkedin.com/in/tom-soto-kitcher-a011902bb" target="_blank" rel="noopener">Thomas Soto-Kitcher</a></li>
   </ul>
 

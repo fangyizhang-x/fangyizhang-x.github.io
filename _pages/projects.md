@@ -16,7 +16,7 @@ The **Embodied Robotics & AI Lab (ERA Lab)** at [Curtin University](https://www.
 
 Our current research directions include:
 - **Embodied AI & Gentle Robotic Manipulation:** tactile and force sensing, low-cost tactile sensors, dexterous and anthropomorphic hands, and gentle manipulation of 3D deformable and fragile objects.
-- **Robot Learning, Navigation & Control:** deep reinforcement learning, visuo-motor policies, imitation learning from human demonstrations, sim-to-real transfer, contact-rich control, and robust robotic navigation in complex, dynamic environments.
+- **Robot Learning & Sim-to-Real Transfer:** deep reinforcement learning, visuo-motor policies, imitation learning from human demonstrations, sim-to-real transfer, and contact-rich control.
 - **Embedded, Edge & Agentic AI:** real-time on-device perception and control, intelligent industrial automation systems, and multimodal agentic AI tutors.
 
 Meet our team on the [People](/people/) page, browse our [Publications](/publications/) and [Teaching](/teaching/) showcases, or see [Join Us](/join-us/) if you are interested in HDR, Honours, or visiting opportunities. For research and industry collaborations, please contact [Dr. Fangyi Zhang](mailto:fangyi.zhang@curtin.edu.au).
