@@ -6,18 +6,18 @@ description: Research in the ERA Lab.
 nav: true
 nav_order: 3
 # display_categories: [Robotics and AI, AI, Beyond]
-display_categories: [Recent Research, Earlier Projects]
+display_categories: [Active Research Themes, Recent Projects, Earlier Projects]
 horizontal: false
 ---
 
 # ERA Lab – Embodied Robotics & AI Lab
 
-The **Embodied Robotics & AI Lab (ERA Lab)** at [Curtin University](https://www.curtin.edu.au/), led by [Dr. Fangyi Zhang](https://staffportal.curtin.edu.au/staff/profile/view/fangyi-zhang-a9c650e7/), advances research across robotics, machine learning, and autonomous systems to enable robots to interact safely and intelligently with the physical world.
+The **Embodied Robotics & AI Lab (ERA Lab)** at [Curtin University](https://www.curtin.edu.au/), led by [Dr. Fangyi Zhang](https://staffportal.curtin.edu.au/staff/profile/view/fangyi-zhang-a9c650e7/), advances research across robotics, embodied/physical AI, machine learning, and autonomous systems to enable robots to interact safely and intelligently with the physical world—with applications spanning industrial automation, agriculture, healthcare, planetary exploration, and other emerging domains.
 
 Our current research directions include:
-- **Embodied AI & Gentle Robotic Manipulation:** tactile and force sensing, low-cost tactile sensors, dexterous and anthropomorphic hands, and gentle manipulation of deformable and fragile objects.
-- **Robot Learning & Sim-to-Real Transfer:** visuo-motor policies, imitation learning from human demonstrations, deep reinforcement learning, and contact-rich control.
-- **Embedded, Edge & Agentic AI:** real-time on-device perception and control, industrial automation, multimodal AI tutors, and applications spanning industrial automation, healthcare, and planetary exploration.
+- **Embodied AI & Gentle Robotic Manipulation:** tactile and force sensing, low-cost tactile sensors, dexterous and anthropomorphic hands, and gentle manipulation of 3D deformable and fragile objects.
+- **Robot Learning, Navigation & Control:** deep reinforcement learning, visuo-motor policies, imitation learning from human demonstrations, sim-to-real transfer, contact-rich control, and robust robotic navigation in complex, dynamic environments.
+- **Embedded, Edge & Agentic AI:** real-time on-device perception and control, intelligent industrial automation systems, and multimodal agentic AI tutors.
 
 Meet our team on the [People](/people/) page, browse our [Publications](/publications/) and [Teaching](/teaching/) showcases, or see [Join Us](/join-us/) if you are interested in HDR, Honours, or visiting opportunities. For research and industry collaborations, please contact [Dr. Fangyi Zhang](mailto:fangyi.zhang@curtin.edu.au).
 

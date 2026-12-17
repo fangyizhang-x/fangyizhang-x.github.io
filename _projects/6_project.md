@@ -3,7 +3,7 @@ layout: page
 title: Deep Learning and Its Utility for Data Mining and Computer Vision 
 description: This is the research I did at the Alibaba DAMO Academy.
 img: assets/img/project_6.png
-importance: 2
+importance: 1
 category: Earlier Projects
 # category: AI
 related_publications: true

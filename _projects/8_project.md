@@ -3,8 +3,8 @@ layout: page
 title: Learning Fabric Manipulation in the Real World with Human Videos
 description: Learning real-world robotic fabric smoothing and folding policies directly from a handful of human video demonstrations without robot data collection (ICRA 2024).
 img: assets/img/publication_preview/learning_fabric.png
-importance: 2
-category: Recent Research
+importance: 3
+category: Recent Projects
 related_publications: true
 ---
 <!-- Project title and date -->

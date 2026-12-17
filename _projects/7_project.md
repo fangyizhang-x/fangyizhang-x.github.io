@@ -4,7 +4,7 @@ title: "Sashimi-Bot: Autonomous Tri-manual Manipulation and Cutting of Deformabl
 description: An autonomous three-armed robotic system combining deep reinforcement learning, visual-tactile feedback, and tool manipulation to slice and plate deformable salmon loins (npj Robotics, 2026; Nature Research Highlight).
 img: assets/img/publication_preview/sashimi_bot.png
 importance: 1
-category: Recent Research
+category: Recent Projects
 related_publications: true
 ---
 <!-- Project title and date -->

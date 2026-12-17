@@ -3,8 +3,8 @@ layout: page
 title: Assessing Compliant Robotic Manipulation with Instrumented Objects
 description: Assessing compliant robotic grasping from a first-object perspective using embedded 3D Hall sensors and neural networks (IEEE RA-L 2024; QUT News highlight).
 img: assets/img/project_5.png
-importance: 3
-category: Recent Research
+importance: 4
+category: Recent Projects
 related_publications: true
 ---
 <!-- Project title and date -->
