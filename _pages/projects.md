@@ -11,7 +11,7 @@ horizontal: false
 ---
 
 <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center mb-4 pb-3" style="border-bottom: 1px solid var(--global-divider-color);">
-  <div class="mr-md-4 mb-3 mb-md-0 flex-shrink-0" style="background-color: #ffffff; padding: 10px 14px; border-radius: 8px; border: 1px solid rgba(0, 0, 0, 0.08);">
+  <div class="mr-md-4 mb-3 mb-md-0 flex-shrink-0" style="background-color: #ffffff; padding: 10px 14px; border-radius: 8px;">
     <img src="/assets/img/era_lab_logo.png" alt="ERA Lab — Embodied Robotics &amp; AI Lab Logo" style="width: 175px; max-width: 100%; height: auto; display: block;">
   </div>
   <div>
