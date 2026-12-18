@@ -689,14 +689,44 @@ footer.sticky-bottom {
 
         abbr {
           display: inline-block;
-          background-color: #e8eef5;
-          color: #1f2937 !important;
-          border: 1px solid rgba(0, 0, 0, 0.12);
+          background-color: var(--venue-default-bg);
+          color: var(--venue-default-text) !important;
+          border: 1px solid var(--venue-default-border);
           font-weight: 600;
           margin-bottom: 0.5rem;
 
+          &.venue-flagship {
+            background-color: var(--venue-flagship-bg);
+            color: var(--venue-flagship-text) !important;
+            border-color: var(--venue-flagship-border);
+          }
+
+          &.venue-materials {
+            background-color: var(--venue-materials-bg);
+            color: var(--venue-materials-text) !important;
+            border-color: var(--venue-materials-border);
+          }
+
+          &.venue-robotics {
+            background-color: var(--venue-robotics-bg);
+            color: var(--venue-robotics-text) !important;
+            border-color: var(--venue-robotics-border);
+          }
+
+          &.venue-ml {
+            background-color: var(--venue-ml-bg);
+            color: var(--venue-ml-text) !important;
+            border-color: var(--venue-ml-border);
+          }
+
+          &.venue-ai {
+            background-color: var(--venue-ai-bg);
+            color: var(--venue-ai-text) !important;
+            border-color: var(--venue-ai-border);
+          }
+
           a {
-            color: #1f2937 !important;
+            color: inherit !important;
 
             &:hover {
               text-decoration: none;

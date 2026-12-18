@@ -1,56 +1,56 @@
 "npj Robotics":
-  color: "#FDE8EE"
+  theme: flagship
 
 "Adv. Mater.":
-  color: "#FDE8EE"
+  theme: flagship
 
 "Light AM":
-  color: "#EFE9F7"
+  theme: materials
 
 "AMT":
-  color: "#EFE9F7"
+  theme: materials
 
 "ACS AEM":
-  color: "#EFE9F7"
+  theme: materials
 
 "IJRR":
-  color: "#DCEBFB"
+  theme: robotics
 
 "RA-L":
-  color: "#E3F0FB"
+  theme: robotics
 
 "RAM":
-  color: "#E3F0FB"
+  theme: robotics
 
 "ICRA":
-  color: "#E3F0FB"
+  theme: robotics
 
 "IROS":
-  color: "#E3F0FB"
+  theme: robotics
 
 "CASE":
-  color: "#E3F0FB"
+  theme: robotics
 
 "ACRA":
-  color: "#E8F1F8"
+  theme: robotics
 
 "NeurIPS":
-  color: "#E9E7FA"
+  theme: ml
 
 "ICLR":
-  color: "#E9E7FA"
+  theme: ml
 
 "CVPRW":
-  color: "#E3F5F2"
+  theme: ai
 
 "ACM MM":
-  color: "#E3F5F2"
+  theme: ai
 
 "SDM":
-  color: "#E3F5F2"
+  theme: ai
 
 "ICASSP":
-  color: "#E3F5F2"
+  theme: ai
 
 "IJCAIW":
-  color: "#E3F5F2"
+  theme: ai
