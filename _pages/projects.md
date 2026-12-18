@@ -10,15 +10,15 @@ display_categories: [Active Research Themes, Recent Projects, Earlier Projects]
 horizontal: false
 ---
 
-<div class="mb-3">
-  <span style="background-color: #ffffff; padding: 10px 16px; border-radius: 8px; display: inline-block;">
-    <img src="/assets/img/era_lab_logo.png" alt="ERA Lab — Embodied Robotics & AI Lab Logo" style="max-width: 220px; height: auto;">
-  </span>
+<div class="d-flex flex-column flex-md-row align-items-start align-items-md-center mb-4 pb-3" style="border-bottom: 1px solid var(--global-divider-color);">
+  <div class="mr-md-4 mb-3 mb-md-0 flex-shrink-0" style="background-color: #ffffff; padding: 10px 14px; border-radius: 8px; border: 1px solid rgba(0, 0, 0, 0.08);">
+    <img src="/assets/img/era_lab_logo.png" alt="ERA Lab — Embodied Robotics &amp; AI Lab Logo" style="width: 175px; max-width: 100%; height: auto; display: block;">
+  </div>
+  <div>
+    <h1 class="mb-2" style="font-size: 1.9rem;">ERA Lab – Embodied Robotics &amp; AI Lab</h1>
+    <p class="mb-0">The <strong>Embodied Robotics &amp; AI Lab (ERA Lab)</strong> at <a href="https://www.curtin.edu.au/" target="_blank" rel="noopener">Curtin University</a>, led by <a href="https://staffportal.curtin.edu.au/staff/profile/view/fangyi-zhang-a9c650e7/" target="_blank" rel="noopener">Dr. Fangyi Zhang</a>, advances research across robotics, embodied/physical AI, machine learning, and autonomous systems to enable robots to interact safely and intelligently with the physical world—with applications spanning industrial automation, agriculture, healthcare, planetary exploration, and other emerging domains.</p>
+  </div>
 </div>
-
-# ERA Lab – Embodied Robotics & AI Lab
-
-The **Embodied Robotics & AI Lab (ERA Lab)** at [Curtin University](https://www.curtin.edu.au/), led by [Dr. Fangyi Zhang](https://staffportal.curtin.edu.au/staff/profile/view/fangyi-zhang-a9c650e7/), advances research across robotics, embodied/physical AI, machine learning, and autonomous systems to enable robots to interact safely and intelligently with the physical world—with applications spanning industrial automation, agriculture, healthcare, planetary exploration, and other emerging domains.
 
 Our current research directions include:
 - **Embodied AI & Gentle Robotic Manipulation:** tactile and force sensing, low-cost tactile sensors, dexterous and anthropomorphic hands, and gentle manipulation of 3D deformable and fragile objects.
