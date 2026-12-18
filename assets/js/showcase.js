@@ -1,4 +1,5 @@
-document.addEventListener("DOMContentLoaded", function () {
+(function () {
+  function initShowcase() {
   document.querySelectorAll(".yt-facade").forEach(function (button) {
     button.addEventListener("click", function () {
       var videoId = button.getAttribute("data-yt-id");
@@ -92,7 +93,11 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   syncSummaryHeights();
+  requestAnimationFrame(syncSummaryHeights);
   window.addEventListener("load", syncSummaryHeights);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(syncSummaryHeights);
+  }
 
   var resizeTimer;
   window.addEventListener("resize", function () {
@@ -156,4 +161,11 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   });
-});
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initShowcase);
+  } else {
+    initShowcase();
+  }
+})();
