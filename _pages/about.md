@@ -3,6 +3,9 @@ layout: about
 title: About
 permalink: /
 subtitle: Lecturer (Assistant Professor),  <a href='https://www.curtin.edu.au/about/learning-teaching/science-engineering/school-of-electrical-engineering-computing-and-mathematical-sciences/'>School of EECMS</a>, <a href='https://www.curtin.edu.au/'>Curtin University</a>. 
+header_logo: /assets/img/era_lab_logo.png
+header_logo_url: /era_lab/
+header_logo_alt: "ERA Lab — Embodied Robotics & AI Lab Logo"
 # Address. Contacts. Moto. Etc.
 
 profile:

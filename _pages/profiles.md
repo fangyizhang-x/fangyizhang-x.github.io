@@ -52,7 +52,7 @@ nav_order: 4
 
 **Semester 1, 2027 (Commencing)**
 - **Brady McMaster** — Honours student — *Building a Bionic Hand with Tactile/Force Sensing for OpenArm 2.0 and its Use Case Study on Gentle Robotic Manipulation*
-- **Ethan Yi De Tan** — Honours student, co-supervised with Dr. Dominic Teichmann (Fiona Stanley Hospital) — *Tactile/Force Feedback for Surgical-Style Manipulation on OpenArm 2.0 and its Use Case Study on Gentle Knot Tightening*
+- **Ethan Yi De Tan** — Honours student, co-supervised with [Dr. Dominic Teichmann](https://research-repository.uwa.edu.au/en/persons/dominic-teichmann/) (Fiona Stanley Hospital) — *Tactile/Force Feedback for Surgical-Style Manipulation on OpenArm 2.0 and its Use Case Study on Gentle Knot Tightening*
 - **Kyle Hameister** — Honours student, co-supervised with [Amandeep Tanday](https://www.linkedin.com/in/amandeep-tanday-7049a4209/) — *Gripper Design for Gentle Robotic Manipulation of Geological Materials for Space Exploration*
 
 **Semester 2, 2026**
