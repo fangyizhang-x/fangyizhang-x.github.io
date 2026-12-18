@@ -1,0 +1,124 @@
+{% assign data = site.data.showcases[include.id] %}
+
+<nav class="showcase-nav" aria-label="Showcase navigation">
+  <a class="showcase-back-link" href="/teaching/">&larr; Back to Teaching</a>
+  <div class="showcase-switcher">
+    <a class="showcase-pill{% if include.id == 'cmpe6012_26s2' %} is-active{% endif %}" href="/teaching/cmpe6012-26s2/">CMPE6012 &middot; 26S2</a>
+    <a class="showcase-pill{% if include.id == 'cmpe6012_25s2' %} is-active{% endif %}" href="/teaching/cmpe6012-25s2/">CMPE6012 &middot; 25S2</a>
+    <a class="showcase-pill{% if include.id == 'icte5005_26s2' %} is-active{% endif %}" href="/teaching/icte5005-26s2/">ICTE5005 &middot; 26S2</a>
+    <a class="showcase-pill{% if include.id == 'icte4005_26s2' %} is-active{% endif %}" href="/teaching/icte4005-26s2/">ICTE4005 &middot; 26S2</a>
+  </div>
+</nav>
+
+<h1 class="showcase-title">{{ data.title }}</h1>
+<p class="showcase-subtitle">
+  {{ data.unit_code }} &mdash; <a href="{{ data.handbook_url }}" target="_blank" rel="noopener">{{ data.unit_name }}</a>
+</p>
+
+<div class="showcase-intro">
+  {{ data.intro | markdownify }}
+</div>
+
+{% if data.cohort_photo %}
+  <div class="showcase-cohort-photo">
+    {%
+      include figure.liquid
+      loading="eager"
+      path=data.cohort_photo
+      title=data.cohort_photo_alt
+      alt=data.cohort_photo_alt
+      class="img-fluid rounded z-depth-1"
+      zoomable=true
+    %}
+  </div>
+{% endif %}
+
+{% if data.projects.size > 3 %}
+  <div class="showcase-controls">
+    <div class="showcase-search-row">
+      <input
+        type="search"
+        id="showcase-search"
+        class="showcase-search-input"
+        placeholder="Filter projects by title, student, or keyword..."
+        aria-label="Filter projects"
+        autocomplete="off"
+      >
+      <button type="button" id="showcase-clear" class="showcase-clear-btn" hidden>Clear</button>
+      <span id="showcase-count" class="showcase-count">Showing {{ data.projects.size }} of {{ data.projects.size }} projects</span>
+    </div>
+    <details class="showcase-index">
+      <summary>Quick Jump: Project Index ({{ data.projects.size }} projects)</summary>
+      <ol class="showcase-index-list">
+        {% for project in data.projects %}
+          <li>
+            <a href="#project-{{ forloop.index }}">{{ project.title }}</a>
+          </li>
+        {% endfor %}
+      </ol>
+    </details>
+  </div>
+{% endif %}
+
+<div class="showcase-list">
+  {% for project in data.projects %}
+    <article class="showcase-card" id="project-{{ forloop.index }}">
+      <header class="showcase-card-header">
+        <div class="showcase-card-title-row">
+          <div class="showcase-card-heading">
+            <span class="showcase-num">Project {{ forloop.index }}</span>
+            <h2 class="showcase-card-title">{{ project.title }}</h2>
+          </div>
+          {% if project.code and project.code != '' %}
+            <a
+              class="showcase-code-btn"
+              href="{{ project.code }}"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub repository for Project {{ forloop.index }}"
+            >
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+              </svg>
+              Code
+            </a>
+          {% endif %}
+        </div>
+        <div class="showcase-students"><strong>Students:</strong> {{ project.students }}</div>
+      </header>
+      <div class="showcase-card-body">
+        <div class="showcase-video-col">
+          <div class="showcase-video-wrap">
+            <button
+              type="button"
+              class="yt-facade"
+              data-yt-id="{{ project.youtube_id }}"
+              data-yt-title="Project {{ forloop.index }} Demo: {{ project.title | escape }}"
+              aria-label="Play demo video for Project {{ forloop.index }}: {{ project.title | escape }}"
+            >
+              <img
+                src="https://i.ytimg.com/vi/{{ project.youtube_id }}/hqdefault.jpg"
+                alt="Demo video thumbnail for {{ project.title | escape }}"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="yt-play-btn" aria-hidden="true">
+                <svg viewBox="0 0 68 48" width="60" height="42">
+                  <path class="yt-play-bg" d="M66.52,7.74c-0.78-2.93-2.49-5.41-5.42-6.19C55.79,.13,34,0,34,0S12.21,.13,6.9,1.55 C3.97,2.33,2.27,4.81,1.48,7.74C0.06,13.05,0,24,0,24s0.06,10.95,1.48,16.26c0.78,2.93,2.49,5.41,5.42,6.19 C12.21,47.87,34,48,34,48s21.79-0.13,27.1-1.55c2.93-0.78,4.64-3.26,5.42-6.19C67.94,34.95,68,24,68,24S67.94,13.05,66.52,7.74z"/>
+                  <path fill="#ffffff" d="M 45,24 27,14 27,34"/>
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="showcase-summary">
+          {{ project.summary | markdownify }}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</div>
+
+<p id="showcase-empty" class="showcase-empty" hidden>No projects match your filter.</p>
+
+<script defer src="{{ '/assets/js/showcase.js' | relative_url | bust_file_cache }}"></script>
