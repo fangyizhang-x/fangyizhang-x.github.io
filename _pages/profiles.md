@@ -51,20 +51,20 @@ nav_order: 4
 #### Honours / Final-Year Project Students
 
 **Semester 1, 2027 (Commencing)**
-- **Brady McMaster** — Honours student — *Building a Bionic Hand with Tactile/Force Sensing for OpenArm 2.0 and its Use Case Study on Gentle Robotic Manipulation*
-- **Ethan Yi De Tan** — Honours student, co-supervised with [Dr. Dominic Teichmann](https://research-repository.uwa.edu.au/en/persons/dominic-teichmann/) (Fiona Stanley Hospital) — *Tactile/Force Feedback for Surgical-Style Manipulation on OpenArm 2.0 and its Use Case Study on Gentle Knot Tightening*
-- **Kyle Hameister** — Honours student, co-supervised with [Amandeep Tanday](https://www.linkedin.com/in/amandeep-tanday-7049a4209/) — *Gripper Design for Gentle Robotic Manipulation of Geological Materials for Space Exploration*
+- **[Brady McMaster](https://www.linkedin.com/in/bradymcmaster/)** — Honours student — *Building a Bionic Hand with Tactile/Force Sensing for OpenArm 2.0 and its Use Case Study on Gentle Robotic Manipulation*
+- **[Ethan Yi De Tan](https://www.linkedin.com/in/ethanydtan/)** — Honours student, co-supervised with [Dr. Dominic Teichmann](https://research-repository.uwa.edu.au/en/persons/dominic-teichmann/) (Fiona Stanley Hospital) — *Tactile/Force Feedback for Surgical-Style Manipulation on OpenArm 2.0 and its Use Case Study on Gentle Knot Tightening*
+- **[Kyle Hameister](https://www.linkedin.com/in/kyle-hameister/)** — Honours student, co-supervised with [Amandeep Tanday](https://www.linkedin.com/in/amandeep-tanday-7049a4209/) — *Gripper Design for Gentle Robotic Manipulation of Geological Materials for Space Exploration*
 
 **Semester 2, 2026**
-- **Bailey Haffner** — Honours student — *Design of a Reconfigurable Tactile Robotic Gripper with Closed-Loop Force Control for the Non-Destructive Collection of Hot-Spring Silica Sinters in Martian Environments*
-- **Baylan Hirjee** — Honours student — *Investigating Low-Cost Upper-Limb Myoelectric Prosthetic Arms with Multi-Gesture Functionality*
-- **Blair Reeves** — Honours student, co-supervised with [Amandeep Tanday](https://www.linkedin.com/in/amandeep-tanday-7049a4209/) — *Building of an Open-Source Haptic Force Feedback Glove for Dexterous Manipulation*
-- **Eunbee Lee, Heyjin Song, and Siyuan Xing** — Master's final-year project students (group project) — *Agentic Multimodal Tutor for Embodied AI & Edge Computing*
-- **Sean Ferris** — Honours student — *Machine Learning for Slip Detection Using a Lab-Collected Tactile Dataset*
-- **Zhiqing Yang** — Master's final-year project student — *Development and Evaluation of an Open-Source Haptic Glove for Dexterous Teleoperation and Demonstration Data Collection*
+- **[Bailey Haffner](https://www.linkedin.com/in/bailey-haffner/)** — Honours student — *Design of a Reconfigurable Tactile Robotic Gripper with Closed-Loop Force Control for the Non-Destructive Collection of Hot-Spring Silica Sinters in Martian Environments*
+- **[Baylan Hirjee](https://www.linkedin.com/in/baylanhirjee/)** — Honours student — *Investigating Low-Cost Upper-Limb Myoelectric Prosthetic Arms with Multi-Gesture Functionality*
+- **[Blair Reeves](https://www.linkedin.com/in/blair-reeves-857a51103/)** — Honours student, co-supervised with [Amandeep Tanday](https://www.linkedin.com/in/amandeep-tanday-7049a4209/) — *Building of an Open-Source Haptic Force Feedback Glove for Dexterous Manipulation*
+- **[Eunbee Lee](https://www.linkedin.com/in/eunbee-lee-905238220/), [Hyejin Song](https://www.linkedin.com/in/hyejin-song-2b45773b4/), and [Siyuan Xing](https://www.linkedin.com/in/siyuanxing/)** — Master's final-year project students (group project) — *Agentic Multimodal Tutor for Embodied AI & Edge Computing*
+- **[Sean Ferris](https://www.linkedin.com/in/sean-ferris-mechatronics/)** — Honours student — *Machine Learning for Slip Detection Using a Lab-Collected Tactile Dataset*
+- **[Zhiqing Yang](https://www.linkedin.com/in/zhiqing-yang-95a902404/)** — Master's final-year project student — *Development and Evaluation of an Open-Source Haptic Glove for Dexterous Teleoperation and Demonstration Data Collection*
 
 **Semester 1, 2026**
-- **Jacob Brancato** — Honours student — *Learning Tactile-Based Robotic Manipulation*
+- **[Jacob Brancato](https://www.linkedin.com/in/jacob-brancato0/)** — Honours student — *Learning Tactile-Based Robotic Manipulation*
 
 ### Alumni
 ---
@@ -77,12 +77,12 @@ nav_order: 4
 - **[Alfred McClelland](https://www.linkedin.com/in/alfred-mcclelland/)** — Honours graduate — *Geometric Shape Classification Using the Low-Cost eFlesh Tactile Sensor*
 - **[Austin Suwandi](https://www.linkedin.com/in/austinsuwandi/)** — Honours graduate — *Development and Evaluation of a Low-Cost Hugging Face LeRobot SO-101 Robotic Arm Using Vision-Language-Action and Imitation Learning Policies for Grasping and Manipulation*
 - **[Bruce Davidson](https://www.linkedin.com/in/bruce-davidson-7b7b53355/)** — Honours graduate — *eFlesh Tactile Sensor Hardware and Data Acquisition*
-- **[Campbell Lamont](https://www.linkedin.com/in/campbell-lamont-3558892bb/)** — Honours graduate — *Development and Application of eFlesh for Robotic Grasping and Manipulation of Delicate Objects*
+- **[Campbell Lamont](https://www.linkedin.com/in/campbell-lamont-3558892bb/)** — Honours graduate, now a Graduate Electrical Engineer at [Wave International](https://www.waveinternational.com/) — *Development and Application of eFlesh for Robotic Grasping and Manipulation of Delicate Objects*
 - **[Christopher Cakir](https://www.linkedin.com/in/chriscakir/)** — Honours graduate — *Design, Integration and Evaluation of an Open-Source Mobile Robotic Manipulator (LeKiwi) for Autonomous Household Assistance* ([GitHub](https://github.com/christopher-cakir/lekiwi_household_platform))
 - **[Danny Cao](https://www.linkedin.com/in/danny-cao-/)** — Honours graduate — *Active Perception for Cluttered-Scene Manipulation with the Open-Source SO-101 Arm* ([GitHub](https://github.com/dannyc-hub/SO101-Arm_AP))
-- **[George Calvert](https://www.linkedin.com/in/george-calvert-41ba91203/)** — Honours graduate, co-supervised with [Prof. Cesar Ortega-Sanchez](https://staffportal.curtin.edu.au/staff/profile/view/cesar-ortega-sanchez-8b14351c/) — *Implementation of a Neural Network on a FPGA Board*
+- **[George Calvert](https://www.linkedin.com/in/george-calvert-41ba91203/)** — Honours graduate, co-supervised with [Prof. Cesar Ortega-Sanchez](https://staffportal.curtin.edu.au/staff/profile/view/cesar-ortega-sanchez-8b14351c/), now a Graduate Electrical Engineer at [OFI](https://ofigroup.com.au/) — *Implementation of a Neural Network on a FPGA Board*
 - **[Giorgio Olivero](https://www.linkedin.com/in/olivero-rndev/), [Marko Koiduste](https://www.linkedin.com/in/marko-koiduste/), and [Prasanna Tandukar](https://www.linkedin.com/in/prasanna-tandukar-400740239/)** — Master's graduates (group project) — *Agentic Multimodal Tutor for Embodied AI and Edge Computing* ([GitHub](https://github.com/PrasannaTandukar/bitcraft))
-- **[Lachlan Raffan](https://www.linkedin.com/in/lachie-raffan2026/)** — Honours graduate — *Design of an Anthropomorphic Robotic Hand with Integrated Tactile Sensors*
+- **[Lachlan Raffan](https://www.linkedin.com/in/lachie-raffan2026/)** — Honours graduate, now a Graduate Project Engineer at [Haultrax](https://haultrax.com/) — *Design of an Anthropomorphic Robotic Hand with Integrated Tactile Sensors*
 - **[Marius Rodari](https://www.linkedin.com/in/mariusrodari/)** — Honours graduate — *Designing a Structure that is Multi-Material Capable and Customisable for 3D Printing Touch Sensors, Expanding upon eFlesh*
 - **[Md Sihab Uddin](https://www.linkedin.com/in/sihab-mte16ruet/)** — Master's graduate — *Edge AI for Real-time Hazard Prediction in Underground Mines* ([GitHub](https://github.com/thisissihab/final_year_project_submission))
 - **[Nicholas Gaman](https://www.linkedin.com/in/nicholasgaman/)** — Honours graduate — *Development and Evaluation of a Low-Cost Anthropomorphic Robotic Hand for Vision-Based Teleoperation and Tactile Grasp Control*
@@ -100,7 +100,7 @@ nav_order: 4
 - **[Taylor Vogt](https://www.linkedin.com/in/taylorleevogt/)** — Honours graduate, now a Professional Mechanical Engineer at [AECOM](https://aecom.com/) — *Simulation Baselines for Compliant Object Manipulation and Tactile Sensing Applications*
 
 **2022 — QUT**
-- **Linh Vu** — Honours graduate
+- **[Linh Vu](https://www.linkedin.com/in/dnlinhvu3006/)** — Honours graduate
 - **Luke Ringsgwandl** — Honours graduate
 
 #### Research Internship Students
