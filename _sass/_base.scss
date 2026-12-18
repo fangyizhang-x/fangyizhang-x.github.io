@@ -792,16 +792,42 @@ footer.sticky-bottom {
       }
 
       .badges {
-        padding-bottom: 0.5rem;
-        span {
-          display: inline-block;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 0.4rem;
+        padding-bottom: 0.25rem;
+
+        &:empty {
+          display: none;
+        }
+
+        > span,
+        > a {
+          display: inline-flex;
+          align-items: center;
+          line-height: 1;
           color: $black-color;
-          height: 100%;
-          padding-right: 0.5rem;
-          vertical-align: middle;
+
+          &:empty,
+          &.altmetric-hidden,
+          &.__dimensions_hide__ {
+            display: none;
+          }
 
           &:hover {
             text-decoration: underline;
+          }
+        }
+
+        .altmetric-embed,
+        .__dimensions_badge_embed__ {
+          img,
+          svg,
+          a {
+            display: block;
+            vertical-align: middle;
           }
         }
       }
