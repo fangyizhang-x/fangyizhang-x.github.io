@@ -59,9 +59,22 @@ layout: default
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-      </h2>
+      <div class="d-flex flex-wrap justify-content-between align-items-baseline">
+        <h2>
+          <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+        </h2>
+        {% if site.linkedin_username %}
+          <a
+            href="https://www.linkedin.com/in/{{ site.linkedin_username }}/recent-activity/all/"
+            target="_blank"
+            rel="noopener"
+            class="small"
+            style="text-decoration: none;"
+          >
+            <i class="fa-brands fa-linkedin mr-1"></i>LinkedIn updates &rarr;
+          </a>
+        {% endif %}
+      </div>
       {% include news.liquid limit=true %}
     {% endif %}
 

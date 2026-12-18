@@ -26,9 +26,12 @@ related_publications: true
     <iframe src="https://www.youtube.com/embed/kQSZlNxYRrs" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Instrumented Objects Demo Video"></iframe>
   </div>
 
-  <p class="mt-3">Links:</p>
+  <p class="mt-3">Links &amp; Media Coverage:</p>
   <ul>
     <li><a href="https://github.com/fangyizhang-x/inst-obj" target="_blank" rel="noopener">Project Page &amp; Code (GitHub)</a></li>
-    <li><a href="https://www.qut.edu.au/news?id=196009" target="_blank" rel="noopener">QUT News Feature: "A little help for robots that don't know their own strength"</a></li>
+    <li><a href="https://www.qut.edu.au/news?id=196009" target="_blank" rel="noopener">QUT News: "A little help for robots that don't know their own strength"</a></li>
+    <li><a href="https://www.foodprocessing.com.au/content/materials-handling-storage-and-supply-chain/news/getting-a-better-grasp-with-robotic-squeezing-force-tool-744912449" target="_blank" rel="noopener">What's New in Food Technology &amp; Manufacturing: "Getting a better grasp with robotic squeezing force tool"</a></li>
+    <li><a href="https://www.openforum.com.au/getting-to-grips-with-robots/" target="_blank" rel="noopener">Open Forum: "Getting to grips with robots"</a></li>
+    <li><a href="https://newsreel.com.au/article/education/researchers-pave-the-way-for-gentle-robots/" target="_blank" rel="noopener">Newsreel: "Researchers pave the way for gentle robots"</a></li>
   </ul>
 </div>
