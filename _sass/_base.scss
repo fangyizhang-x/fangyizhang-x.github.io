@@ -689,11 +689,14 @@ footer.sticky-bottom {
 
         abbr {
           display: inline-block;
-          background-color: var(--global-theme-color);
+          background-color: #e8eef5;
+          color: #1f2937 !important;
+          border: 1px solid rgba(0, 0, 0, 0.12);
+          font-weight: 600;
           margin-bottom: 0.5rem;
 
           a {
-            color: white;
+            color: #1f2937 !important;
 
             &:hover {
               text-decoration: none;

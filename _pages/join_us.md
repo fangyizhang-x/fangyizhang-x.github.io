@@ -7,7 +7,17 @@ nav_order: 6
 description: Guidelines for prospective students (HDR, Honours, undergraduates, interns, RAs, and postdocs).
 ---
 
-***I am seeking highly motivated students with a keen interest in robotics and AI.***
+<div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center mb-4 pb-3" style="border-bottom: 1px solid var(--global-divider-color);">
+  <div class="mr-sm-4 mb-3 mb-sm-0 flex-shrink-0" style="background-color: #ffffff; padding: 8px 12px; border-radius: 8px; border: 1px solid rgba(0, 0, 0, 0.08);">
+    <a href="/era_lab/">
+      <img src="/assets/img/era_lab_logo.png" alt="ERA Lab — Embodied Robotics &amp; AI Lab Logo" style="width: 130px; max-width: 100%; height: auto; display: block;">
+    </a>
+  </div>
+  <div>
+    <h1 class="mb-2" style="font-size: 1.9rem;">Join Us</h1>
+    <p class="mb-0"><strong><em>I am seeking highly motivated students and researchers with a keen interest in robotics and AI</em></strong> to join the <a href="/era_lab/">Embodied Robotics &amp; AI Lab (ERA Lab)</a> at Curtin University. Meet our team on the <a href="/people/">People</a> page.</p>
+  </div>
+</div>
 
 ## For prospective visiting researchers/students:
 ---
