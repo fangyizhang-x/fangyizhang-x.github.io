@@ -1689,6 +1689,33 @@ ninja-keys::part(ninja-input-wrapper) {
   }
 }
 
+.showcase-summary-content.is-clamped {
+  max-height: var(--summary-collapsed-height, 185px);
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+}
+
+.showcase-summary-toggle {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--global-theme-color);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &[hidden] {
+    display: none !important;
+  }
+}
+
 .showcase-empty {
   margin-top: 1.5rem;
   text-align: center;
@@ -1697,4 +1724,10 @@ ninja-keys::part(ninja-input-wrapper) {
   &[hidden] {
     display: none !important;
   }
+}
+
+#hdr-students,
+#honours-projects,
+#visiting-researchers {
+  scroll-margin-top: 5rem;
 }

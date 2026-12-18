@@ -21,11 +21,89 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".showcase-card"));
+
+  function syncSummaryHeights() {
+    var isDesktop = window.innerWidth >= 768;
+
+    cards.forEach(function (card) {
+      if (card.hidden) return;
+
+      var videoWrap = card.querySelector(".showcase-video-wrap");
+      var content = card.querySelector(".showcase-summary-content");
+      var toggleBtn = card.querySelector(".showcase-summary-toggle");
+      if (!content || !toggleBtn) return;
+
+      var targetHeight = 145;
+      var maxUnclampedHeight = targetHeight + 16;
+      if (isDesktop && videoWrap) {
+        var videoHeight = videoWrap.getBoundingClientRect().height;
+        if (videoHeight > 0) {
+          targetHeight = Math.max(110, Math.round(videoHeight - 28));
+          maxUnclampedHeight = Math.round(videoHeight) + 4;
+        }
+      }
+
+      content.style.setProperty("--summary-collapsed-height", targetHeight + "px");
+
+      var wasClamped = content.classList.contains("is-clamped");
+      if (wasClamped) {
+        content.classList.remove("is-clamped");
+      }
+      var fullHeight = content.scrollHeight;
+
+      if (fullHeight > maxUnclampedHeight) {
+        toggleBtn.hidden = false;
+        if (content.dataset.expanded === "true") {
+          content.classList.remove("is-clamped");
+          toggleBtn.setAttribute("aria-expanded", "true");
+          toggleBtn.textContent = "Show less";
+        } else {
+          content.classList.add("is-clamped");
+          toggleBtn.setAttribute("aria-expanded", "false");
+          toggleBtn.textContent = "Read more";
+        }
+      } else {
+        content.classList.remove("is-clamped");
+        toggleBtn.hidden = true;
+      }
+    });
+  }
+
+  document.querySelectorAll(".showcase-summary-toggle").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var summaryCol = button.closest(".showcase-summary");
+      var content = summaryCol ? summaryCol.querySelector(".showcase-summary-content") : null;
+      if (!content) return;
+
+      var expanded = content.dataset.expanded === "true";
+      if (expanded) {
+        content.dataset.expanded = "false";
+        content.classList.add("is-clamped");
+        button.setAttribute("aria-expanded", "false");
+        button.textContent = "Read more";
+      } else {
+        content.dataset.expanded = "true";
+        content.classList.remove("is-clamped");
+        button.setAttribute("aria-expanded", "true");
+        button.textContent = "Show less";
+      }
+    });
+  });
+
+  syncSummaryHeights();
+  window.addEventListener("load", syncSummaryHeights);
+
+  var resizeTimer;
+  window.addEventListener("resize", function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(syncSummaryHeights, 150);
+  });
+
   var searchInput = document.getElementById("showcase-search");
   var clearBtn = document.getElementById("showcase-clear");
   var countEl = document.getElementById("showcase-count");
   var emptyEl = document.getElementById("showcase-empty");
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".showcase-card"));
 
   if (!searchInput || cards.length === 0) return;
 
@@ -54,6 +132,8 @@ document.addEventListener("DOMContentLoaded", function () {
     if (emptyEl) {
       emptyEl.hidden = visible !== 0;
     }
+
+    syncSummaryHeights();
   }
 
   searchInput.addEventListener("input", applyFilter);

@@ -112,7 +112,18 @@
           </div>
         </div>
         <div class="showcase-summary">
-          {{ project.summary | markdownify }}
+          <div class="showcase-summary-content" id="summary-{{ forloop.index }}">
+            {{ project.summary | markdownify }}
+          </div>
+          <button
+            type="button"
+            class="showcase-summary-toggle"
+            aria-expanded="false"
+            aria-controls="summary-{{ forloop.index }}"
+            hidden
+          >
+            Read more
+          </button>
         </div>
       </div>
     </article>

@@ -4,7 +4,7 @@ title: "Join Us"
 permalink: /join-us/
 nav: true
 nav_order: 6
-description: Guidelines for prospective students (HDR, Honours, undergraduates, interns, RAs, and postdocs).
+description: Guidelines for prospective HDR (PhD/MPhil/MRes) students, Honours/final-year project students, and visiting researchers.
 ---
 
 <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center mb-4 pb-3" style="border-bottom: 1px solid var(--global-divider-color);">
@@ -19,28 +19,24 @@ description: Guidelines for prospective students (HDR, Honours, undergraduates, 
   </div>
 </div>
 
-## For prospective visiting researchers/students:
----
-Please send your **CV**, a **research proposal** (1–2 pages: topic, objectives, how it connects to my group's work, and intended visit dates), and details of your **funding** to [fangyi.zhang@curtin.edu.au](mailto:fangyi.zhang@curtin.edu.au). We welcome researchers and students supported by Chinese Government Scholarships (CSC).
+**Jump to:** [HDR (PhD / MPhil / MRes)](#hdr-students) &middot; [Honours / Final-Year Projects](#honours-projects) &middot; [Visiting Researchers / Students](#visiting-researchers)
 
-## For prospective honours/final-year project students:
----
-If you are passionate about robotics and/or AI and have a relevant background, [email me](mailto:fangyi.zhang@curtin.edu.au) with a short CV, your academic record, and a few sentences on which of my research themes interests you and why.
+<h2 id="hdr-students">For prospective HDR (PhD/MPhil/MRes) students</h2>
 
-## For prospective HDR (PhD/MPhil/MRes) students:
 ---
-I receive many enquiries and can take on only a small number of HDR students each year. To give every serious application proper attention, please read this section before contacting me. **Enquiries that do not follow these steps will not receive a reply.**
+
+I receive many enquiries and can take on only a small number of HDR students each year. To give every serious application proper attention, please read this section carefully before contacting me. **Generic emails or enquiries that do not follow these steps will not receive a reply.** I aim to reply to complete, well-matched applications within 2–3 weeks; if you plan to apply for a Curtin RTP scholarship, please contact me at least 2–3 months before the main round opens (1 July – 18 August).
 
 ### Before You Contact Me
 
 #### Is this a good fit?
 
-My group works on robots that interact physically and gently with the world, including:
+My group works on embodied AI and robotics systems that interact physically and safely with the world, including (see [ERA Lab](/era_lab/) and [Publications](/publications/) for recent work):
 
-- tactile and force sensing for manipulation
-- gentle grasping and handling of soft, fragile or deformable objects
-- learning-based and model-based control for contact-rich tasks
-- applications in industrial automation and medical robotics
+- embodied AI, tactile and force sensing, and gentle manipulation of soft, fragile, or deformable objects
+- robot learning, sim-to-real transfer, and model-based or learning-based control for contact-rich tasks
+- embedded, edge, and agentic AI for real-time perception, control, and intelligent automation
+- applications spanning industrial automation, healthcare, agriculture, planetary exploration, and other emerging domains
 
 Successful applicants usually have:
 
@@ -53,29 +49,27 @@ Successful applicants usually have:
 
 #### What to send
 
-Email [fangyi.zhang@curtin.edu.au](mailto:fangyi.zhang@curtin.edu.au) with the subject line **"HDR application: [your name] – [proposed topic]"**, including in one message:
+Email [fangyi.zhang@curtin.edu.au](mailto:fangyi.zhang@curtin.edu.au) with the subject line **"HDR application: [your name] – [proposed topic]"**, attaching PDFs directly (or sharing one clean folder link) in a single message:
 
-1. **CV**: degrees, research projects, publications and technical skills.
+1. **CV**: degrees, research projects, publications, and technical skills.
 2. **Academic transcripts** for all degrees.
-3. **Critical review (1–2 pages, referenced)** of one or two papers from the last three years related to the themes above: what they contribute, their main weakness, and one research question you would pursue next. Please write this yourself; we will discuss it in detail at interview.
-4. **Code sample**: a link to a repository you wrote, noting which parts are yours.
-5. **Thesis or best piece of research writing** (PDF).
-6. **Two referees**, at least one a former research supervisor.
-7. **Funding plans**: the scholarship(s) you intend to apply for, your intended start date, and whether you are a domestic or international applicant.
-
-Generic emails that do not refer to my research will not be answered.
+3. **Critical review (1–2 pages, referenced)** of one or two recent papers (from the last three years) related to the themes above—ideally including at least one paper from the [ERA Lab](/publications/) alongside a recent top-venue paper (e.g., *IJRR*, *T-RO*, *RA-L*, *ICRA*, *IROS*, *CoRL*, *RSS*, *npj Robotics*): what they contribute, their main weakness, and one research question you would pursue next. Please write this yourself without AI-generated analysis; we will probe your reasoning in detail at interview.
+4. **Code sample**: a link to a public repository you wrote, noting which parts are yours (or a short, self-contained code sample if your previous work is proprietary).
+5. **Research writing sample**: your thesis, a published paper, or your best technical report (PDF).
+6. **Two referees**: names, affiliations, and email addresses of two referees (at least one a former research supervisor); referees are only contacted after shortlisting.
+7. **Funding plans &amp; eligibility**: the scholarship(s) you intend to apply for, your intended start date, whether you are a domestic or international applicant, and confirmation that you meet Curtin's HDR entry and English language requirements (including your test score if applicable; see sections 1–2 below). Note that Curtin RTP scholarships are highly competitive, especially for international applicants.
 
 #### Selection process
 
 1. I review complete applications and shortlist candidates.
-2. Shortlisted candidates receive a short paper to read before an online interview (about 60 minutes) with me and a co-supervisor.
+2. Shortlisted candidates receive a short paper to read a few days before an online interview (about 60 minutes) with me and a co-supervisor.
 3. The interview covers your research experience, the paper and your critical review, technical questions in mathematics, programming and robotics, a short design problem, and your goals.
-4. I contact your referees before confirming support.
+4. I contact your referees after the interview before confirming support.
 5. If I support your application, you then submit the EOI naming me as your preferred supervisor (see How to Apply below).
 
 #### What to expect
 
-**From me:** regular one-to-one meetings, timely feedback on your writing, access to robot hardware in the [ERA Lab](https://fangyizhang.com/era_lab/), and support with publications and career development.
+**From me:** regular one-to-one meetings, timely feedback on your writing, access to robot arms, tactile/force sensors, and edge AI platforms in the [ERA Lab](/era_lab/), and support with publications and career development.
 
 **From you:** ownership of your project, steady progress between meetings, honest reporting of results (including failures), and acting on feedback.
 
@@ -161,3 +155,15 @@ Curtin uses **three** formal milestones; each requires documentation and an **or
 *   Scholarships (RTP). [RTP page](https://www.curtin.edu.au/study/higher-degree-by-research/rtp-scholarship/), [Scholarships & grants](https://www.curtin.edu.au/study/scholarships/applying-for-a-scholarship/hdr-scholarships-awards-and-grants/).
 
 </details>
+
+<h2 id="honours-projects">For prospective honours/final-year project students</h2>
+
+---
+
+If you are passionate about robotics and/or AI and have a relevant background, [email me](mailto:fangyi.zhang@curtin.edu.au) with a short CV, your academic record, and a few sentences on which of my research themes interests you and why.
+
+<h2 id="visiting-researchers">For prospective visiting researchers/students</h2>
+
+---
+
+Please send your **CV**, a **research proposal** (1–2 pages: topic, objectives, how it connects to my group's work, and intended visit dates), and details of your **funding** to [fangyi.zhang@curtin.edu.au](mailto:fangyi.zhang@curtin.edu.au). We welcome researchers and students supported by Chinese Government Scholarships (CSC).
